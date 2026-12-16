@@ -63,34 +63,4 @@ public class Question implements Serializable {
     public String getCorrectAnswer() {
         return correctAnswer;
     }
-
-	public String getTitle() {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	public String getSubject() {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	public String getStartTime() {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	public String getEndDate() {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
-	public int getDuration() {
-		// TODO Auto-generated method stub
-		return 0;
-	}
-
-	public String getTitle1() {
-		// TODO Auto-generated method stub
-		return null;
-	}
 }

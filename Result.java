@@ -7,11 +7,10 @@ public class Result implements Serializable {
     private int wrong;
     private double score;
 
-    public Result(
-            int total,
-            int correct,
-            int wrong,
-            double score) {
+    public Result(int total,
+                  int correct,
+                  int wrong,
+                  double score) {
 
         this.total = total;
         this.correct = correct;
